@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Power of Nature Pharmacy | Home</title>
+  <link rel="stylesheet" href="/styles/home.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+<header class="pharmacy-header">
+  <div class="container header-flex">
+    <div class="logo-area">
+      <i class="fas fa-leaf logo-icon"></i>
+      <div>
+        <h1>The Power of Nature Pharmacy</h1>
+        <p class="tagline">earth’s wisdom · natural healing</p>
+      </div>
+    </div>
+    <nav class="main-nav">
+      <a href="home.html" class="nav-link active">Home</a>
+      <a href="service.html" class="nav-link">Our Services</a>
+      <a href="contact.html" class="nav-link">Contact</a>
+    </nav>
+    <div class="cart-icon-wrapper" id="cartToggleBtn">
+      <i class="fas fa-shopping-cart cart-icon"></i>
+      <span id="cartCountBadge" class="cart-badge">0</span>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container hero-content">
+    <h2>Harnessing the power of <span class="highlight">mineral earth & gentle botanicals</span></h2>
+    <p>Traditional remedies · Premium clays · Intestinal wellness for all ages</p>
+    <div class="hero-badge"><i class="fas fa-seedling"></i> 100% natural origin</div>
+  </div>
+</section>
+
+<main class="container products-section">
+  <h2 class="section-title"><i class="fas fa-mortar-board"></i> Our sacred remedies</h2>
+  <div class="products-grid" id="productsGrid">
+    <!-- Maiden Coal -->
+    <div class="product-card" data-id="maiden-coal" data-name="Maiden Coal" data-price="14.99">
+      <div class="product-img"><i class="fas fa-gem"></i></div>
+      <h3>Maiden Coal</h3>
+      <p class="product-desc">Pure mineral carbon complex · supports natural detox & digestion.</p>
+      <div class="price-row">$14.99 <span class="unit">/ 60g</span></div>
+      <button class="add-to-cart-btn"><i class="fas fa-plus-circle"></i> Add to cart</button>
+    </div>
+    <!-- Red Clay -->
+    <div class="product-card" data-id="clay-red" data-name="Red Clay" data-price="9.99">
+      <div class="product-img clay-icon"><i class="fas fa-mountain"></i><span class="clay-dot red-dot"></span></div>
+      <h3>Red Clay <span class="clay-badge">iron-rich</span></h3>
+      <p class="product-desc">Deep mineral cleansing · revitalizing mask & internal use.</p>
+      <div class="price-row">$9.99 <span class="unit">/ 200g</span></div>
+      <button class="add-to-cart-btn"><i class="fas fa-plus-circle"></i> Add to cart</button>
+    </div>
+    <!-- Yellow Clay -->
+    <div class="product-card" data-id="clay-yellow" data-name="Yellow Clay" data-price="9.99">
+      <div class="product-img clay-icon"><i class="fas fa-mountain"></i><span class="clay-dot yellow-dot"></span></div>
+      <h3>Yellow Clay <span class="clay-badge">radiant glow</span></h3>
+      <p class="product-desc">Gentle exfoliation & mineral balance, perfect for sensitive systems.</p>
+      <div class="price-row">$9.99 <span class="unit">/ 200g</span></div>
+      <button class="add-to-cart-btn"><i class="fas fa-plus-circle"></i> Add to cart</button>
+    </div>
+    <!-- Green Clay -->
+    <div class="product-card" data-id="clay-green" data-name="Green Clay" data-price="9.99">
+      <div class="product-img clay-icon"><i class="fas fa-mountain"></i><span class="clay-dot green-dot"></span></div>
+      <h3>Green Clay <span class="clay-badge">detox power</span></h3>
+      <p class="product-desc">Rich in montmorillonite · absorbs impurities, supports immunity.</p>
+      <div class="price-row">$9.99 <span class="unit">/ 200g</span></div>
+      <button class="add-to-cart-btn"><i class="fas fa-plus-circle"></i> Add to cart</button>
+    </div>
+    <!-- White Clay -->
+    <div class="product-card" data-id="clay-white" data-name="White Clay" data-price="9.99">
+      <div class="product-img clay-icon"><i class="fas fa-mountain"></i><span class="clay-dot white-dot"></span></div>
+      <h3>White Clay <span class="clay-badge">ultra-fine</span></h3>
+      <p class="product-desc">Calcium-rich, soft purification for oral & topical wellness.</p>
+      <div class="price-row">$9.99 <span class="unit">/ 200g</span></div>
+      <button class="add-to-cart-btn"><i class="fas fa-plus-circle"></i> Add to cart</button>
+    </div>
+    <!-- Intestinal worms - Children -->
+    <div class="product-card" data-id="worm-child" data-name="WormClear® for Children" data-price="16.99">
+      <div class="product-img"><i class="fas fa-child"></i></div>
+      <h3>Intestinal Worms Care <span class="age-tag">kids 2+</span></h3>
+      <p class="product-desc">Gentle herbal syrup · eliminates common worms, supports gut flora.</p>
+      <div class="price-row">$16.99 <span class="unit">/ 120ml</span></div>
+      <button class="add-to-cart-btn"><i class="fas fa-plus-circle"></i> Add to cart</button>
+    </div>
+    <!-- Intestinal worms - Adults -->
+    <div class="product-card" data-id="worm-adult" data-name="WormClear® Adult Formula" data-price="21.99">
+      <div class="product-img"><i class="fas fa-user-md"></i></div>
+      <h3>Intestinal Worms Care <span class="age-tag">adult strength</span></h3>
+      <p class="product-desc">Full-spectrum anthelmintic · effective & nature-derived formula.</p>
+      <div class="price-row">$21.99 <span class="unit">/ 60 tablets</span></div>
+      <button class="add-to-cart-btn"><i class="fas fa-plus-circle"></i> Add to cart</button>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="container footer-inner">
+    <p><i class="fas fa-hand-holding-heart"></i> The Power of Nature Pharmacy — bridging ancestral earth wisdom & modern wellness</p>
+    <p class="disclaimer">🌿 These traditional remedies are intended to support wellbeing. Always consult a specialist.</p>
+  </div>
+</footer>
+
+<!-- Cart Sidebar -->
+<div id="cartOverlay" class="cart-overlay"></div>
+<div id="cartSidebar" class="cart-sidebar">
+  <div class="cart-header"><h3><i class="fas fa-shopping-basket"></i> Your natural basket</h3><button id="closeCartBtn" class="close-cart"><i class="fas fa-times"></i></button></div>
+  <div id="cartItemsList" class="cart-items-list"><div class="empty-cart-msg">✨ Your cart is empty. Add nature's gifts ✨</div></div>
+  <div class="cart-footer">
+    <div class="cart-total">Total: <span id="cartTotalPrice">$0.00</span></div>
+    <div class="cart-actions"><button id="clearCartBtn" class="clear-cart-btn"><i class="fas fa-trash-alt"></i> Clear all</button><button id="checkoutMockBtn" class="checkout-btn"><i class="fas fa-lock"></i> Proceed to wellness</button></div>
+    <p class="note-cart">*simple demo · secure trading simulated</p>
+  </div>
+</div>
+<div id="toastMsg" class="toast-notification">Item added</div>
+
+<script src="home.js"></script>
+</body>
+</html>

@@ -1,0 +1,99 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: 'Inter', sans-serif;
+  background: #fafef7;
+  color: #1f3a1a;
+}
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+.pharmacy-header {
+  background: linear-gradient(135deg, #7fbf4f, #6ba84b);
+  border-bottom: 3px solid #5a9540;
+}
+.header-flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 0;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.logo-area {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.logo-icon {
+  font-size: 2rem;
+  background: #c8e6b8;
+  padding: 8px;
+  border-radius: 60px;
+  color: #2d5a2d;
+}
+.logo-area h1 {
+  font-size: 1.5rem;
+  color: #1f3a1a;
+}
+.main-nav {
+  display: flex;
+  gap: 28px;
+}
+.nav-link {
+  text-decoration: none;
+  font-weight: 600;
+  color: #f4fad6;
+  padding: 6px 0;
+  border-bottom: 2px solid transparent;
+}
+.nav-link.active, .nav-link:hover {
+  border-bottom-color: #a8d870;
+}
+.services-hero {
+  background: #d9f0cb;
+  text-align: center;
+  padding: 60px 0;
+}
+.services-hero h1 {
+  font-size: 2.2rem;
+  color: #1f3a1a;
+  margin-bottom: 8px;
+}
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 32px;
+  padding: 60px 0;
+}
+.service-card {
+  background: white;
+  border-radius: 32px;
+  padding: 32px 24px;
+  text-align: center;
+  box-shadow: 0 12px 24px -12px rgba(0,0,0,0.1);
+  border: 1px solid #d3ecba;
+  transition: 0.2s;
+}
+.service-card:hover { transform: translateY(-5px); background: #f9fdef; }
+.service-icon {
+  font-size: 2.8rem;
+  color: #6ba84b;
+  margin-bottom: 20px;
+}
+.service-card h3 {
+  font-size: 1.4rem;
+  margin-bottom: 12px;
+  color: #1f3a1a;
+}
+footer {
+  background: #1a3a1a;
+  color: #d4eec2;
+  padding: 28px 0;
+  text-align: center;
+}
